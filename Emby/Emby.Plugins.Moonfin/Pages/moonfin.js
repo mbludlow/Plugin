@@ -211,7 +211,7 @@ define(['baseView', 'loading', 'emby-input', 'emby-button', 'emby-checkbox', 'em
             'subtitlesBackgroundColor', 'nextUpBehavior', 'defaultDownloadQuality'
         ],
         bool: [
-            'screensaverEnabled', 'screensaverDuringAudio', 'screensaverRequireRating', 'playlistsGroupByType',
+            'screensaverEnabled', 'screensaverDuringAudio', 'screensaverRequireRating', 'showAlphabeticalFilters', 'playlistsGroupByType',
             'showChapterMarkers', 'showDescriptionOnPause', 'osdLockEnabled', 'playerSwipeGestures',
             'liveTvDirectPlayEnabled', 'audioNightMode', 'assDirectPlay', 'pgsDirectPlay', 'subtitlesShadow',
             'subtitlesUseEmbeddedStyles', 'subtitlesUseEmbeddedFontSizes', 'downloadWifiOnly',

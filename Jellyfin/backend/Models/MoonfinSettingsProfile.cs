@@ -1147,6 +1147,9 @@ public class MoonfinSettingsProfile
     [JsonPropertyName("libraryCardTitles")]
     public bool? LibraryCardTitles { get; set; }
 
+    [JsonPropertyName("showAlphabeticalFilters")]
+    public bool? ShowAlphabeticalFilters { get; set; }
+
     [JsonPropertyName("hideBackdropsInLibraries")]
     public bool? HideBackdropsInLibraries { get; set; }
 

@@ -395,6 +395,7 @@ namespace Emby.Plugins.Moonfin.Models
         [JsonPropertyName("groupItemsIntoCollections")] public bool? GroupItemsIntoCollections { get; set; }
         [JsonPropertyName("showMediaDetailsOnLibraryPage")] public bool? ShowMediaDetailsOnLibraryPage { get; set; }
         [JsonPropertyName("libraryCardTitles")] public bool? LibraryCardTitles { get; set; }
+        [JsonPropertyName("showAlphabeticalFilters")] public bool? ShowAlphabeticalFilters { get; set; }
         [JsonPropertyName("hideBackdropsInLibraries")] public bool? HideBackdropsInLibraries { get; set; }
         [JsonPropertyName("hideLibraryWatchProgress")] public bool? HideLibraryWatchProgress { get; set; }
         [JsonPropertyName("hideLibraryUnwatchedCount")] public bool? HideLibraryUnwatchedCount { get; set; }

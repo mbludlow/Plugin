@@ -4702,6 +4702,15 @@
                                 </select>
                             </div>
                             <div class="inputContainer">
+                                <label class="inputLabel inputLabelUnfocused" for="DefaultShowAlphabeticalFilters">Show Alphabet</label>
+                                <select id="DefaultShowAlphabeticalFilters" is="emby-select">
+                                    <option value="">Not set (user decides)</option>
+                                    <option value="true">Yes</option>
+                                    <option value="false">No</option>
+                                </select>
+                                <div class="fieldDescription">Show the alphabetical jump bar in libraries by default.</div>
+                            </div>
+                            <div class="inputContainer">
                                 <label class="inputLabel inputLabelUnfocused" for="DefaultLibraryOriginalTitleMode">Show Original Title</label>
                                 <select id="DefaultLibraryOriginalTitleMode" is="emby-select">
                                     <option value="">Not set (user decides)</option>
@@ -7950,7 +7959,7 @@
                 ],
                 bool: [
                     'screensaverEnabled', 'screensaverDuringAudio', 'screensaverRequireRating',
-                    'playlistsGroupByType', 'showChapterMarkers', 'showDescriptionOnPause', 'osdLockEnabled',
+                    'showAlphabeticalFilters', 'playlistsGroupByType', 'showChapterMarkers', 'showDescriptionOnPause', 'osdLockEnabled',
                     'playerSwipeGestures', 'liveTvDirectPlayEnabled', 'audioNightMode', 'assDirectPlay',
                     'pgsDirectPlay', 'subtitlesShadow', 'subtitlesUseEmbeddedStyles',
                     'subtitlesUseEmbeddedFontSizes', 'syncPlayEnableSyncCorrection', 'syncPlayUseSpeedToSync',
